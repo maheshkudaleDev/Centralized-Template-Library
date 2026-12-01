@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Template Hub is the internal library for browsing and previewing client HTML templates."
+    />
+    <meta name="theme-color" content="#f4f5f7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>Template Hub</title>
+    <script>
+      try {
+        var raw = localStorage.getItem("template-hub:preferences")
+        var theme = raw ? JSON.parse(raw).theme : "light"
+        var dark =
+          theme === "dark" ||
+          (theme === "system" && window.matchMedia("(prefers-color-scheme: dark)").matches)
+        if (dark) document.documentElement.classList.add("dark")
+        document.documentElement.style.colorScheme = dark ? "dark" : "light"
+        var meta = document.querySelector('meta[name="theme-color"]')
+        if (meta) meta.setAttribute("content", dark ? "#0d0f14" : "#f4f5f7")
+      } catch (error) {
+        /* Keep the default light theme when stored preferences are unreadable. */
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-DNn6NX66.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Barchu3F.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

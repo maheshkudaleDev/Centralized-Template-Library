@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#9c2b2b"/>
+  <g fill="#1a120c"><text x="120" y="250" font-size="140" font-family="Georgia" fill="#fff" opacity="0.9">“</text><rect x="250" y="200" width="400" height="12" fill="#fff"/><rect x="250" y="230" width="340" height="12" fill="#fff" opacity="0.7"/></g>
+  <text x="36" y="56" fill="#f3efe7" font-family="Georgia, serif" font-size="28">Pull quote</text>
+</svg>

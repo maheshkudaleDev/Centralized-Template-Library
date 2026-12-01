@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#1f4d3a"/>
+  <g fill="#a6843d"><rect x="180" y="120" width="440" height="280" rx="8" fill="#fff" opacity="0.95"/><rect x="210" y="160" width="220" height="16" rx="4"/><rect x="210" y="196" width="360" height="8" rx="3" opacity="0.35"/><rect x="210" y="216" width="340" height="8" rx="3" opacity="0.35"/><rect x="210" y="250" width="180" height="90" rx="6" opacity="0.2"/></g>
+  <text x="36" y="56" fill="#f6f1e7" font-family="Georgia, serif" font-size="28">Chapter layout</text>
+</svg>

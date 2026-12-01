@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+      <rect width="1200" height="720" fill="#10243e"/>
+      <rect x="0" y="0" width="280" height="720" fill="#0f7c7a"/>
+      <rect x="360" y="140" width="300" height="160" rx="16" fill="#173454"/>
+      <rect x="690" y="140" width="360" height="160" rx="16" fill="#173454"/>
+      <rect x="360" y="330" width="690" height="220" rx="16" fill="#173454"/>
+      <text x="360" y="620" fill="#f4f7f8" font-family="Segoe UI, sans-serif" font-size="42">Client Alpha</text>
+    </svg>

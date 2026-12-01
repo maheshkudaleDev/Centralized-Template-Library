@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#14172a"/>
+  <g fill="#14b8c7"><rect x="70" y="180" width="150" height="140" rx="12" fill="#fff"/><rect x="240" y="180" width="150" height="140" rx="12" fill="#fff"/><rect x="410" y="180" width="150" height="140" rx="12" fill="#fff"/><rect x="580" y="180" width="150" height="140" rx="12" fill="#fff"/></g>
+  <text x="36" y="56" fill="#ffffff" font-family="Georgia, serif" font-size="28">Metrics</text>
+</svg>

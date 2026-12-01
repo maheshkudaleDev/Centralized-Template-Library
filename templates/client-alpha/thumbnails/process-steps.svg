@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#10243e"/>
+  <g fill="#0f7c7a"><circle cx="180" cy="180" r="28" fill="#fff"/><circle cx="180" cy="260" r="28" fill="#fff"/><circle cx="180" cy="340" r="28" fill="#fff"/><rect x="230" y="166" width="360" height="28" rx="6" fill="#fff"/><rect x="230" y="246" width="320" height="28" rx="6" fill="#fff"/><rect x="230" y="326" width="280" height="28" rx="6" fill="#fff"/></g>
+  <text x="36" y="56" fill="#ffffff" font-family="Georgia, serif" font-size="28">Process</text>
+</svg>

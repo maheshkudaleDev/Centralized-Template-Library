@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Process Steps</title>
+  <style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  img, svg { max-width: 100%; display: block; }
+  button, input { font: inherit; }
+  a { color: inherit; }
+  @media (max-width: 720px) {
+    .wrap { padding: 28px 18px 64px !important; }
+    h1 { font-size: 34px !important; }
+    .grid, .cols-3, .cols-2, .steps, .plans { grid-template-columns: 1fr !important; }
+    .split { display: block !important; }
+    .note { margin: 18px 0 0 !important; }
+  }
+
+    body { background: #f3f6f8; color: #1a2330; font-family: "Segoe UI", sans-serif; }
+    .top { display: flex; justify-content: space-between; padding: 16px 32px; background: #10243e; color: #e8eef5; font-size: 13px; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 40px 28px 72px; }
+    h1 { font-size: 44px; letter-spacing: -0.04em; line-height: 1.05; margin: 8px 0 12px; }
+    h2 { font-size: 20px; margin: 0 0 8px; }
+    p, li { font-size: 15px; line-height: 1.6; color: #314052; }
+    .kicker { color: #0f7c7a; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 12px; }
+    .hero { background: #10243e; color: white; padding: 48px 32px; }
+    .hero p { color: #d5deea; }
+    .grid, .cols-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .cols-2 { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 18px; }
+    .card { background: white; border: 1px solid #d9e1e8; border-radius: 12px; padding: 16px; }
+    .teal { color: #0f7c7a; }
+    button.action, .pill { background: #0f7c7a; color: white; border: 0; border-radius: 8px; padding: 10px 14px; cursor: pointer; }
+    .ghost { background: transparent; color: #10243e; border: 1px solid #c5d0da; }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th, td { text-align: left; padding: 12px; border-bottom: 1px solid #e4ebf0; font-size: 14px; }
+    th { color: #10243e; }
+    .steps { display: grid; gap: 12px; }
+    .step { display: grid; grid-template-columns: 42px 1fr; gap: 12px; background: white; border-radius: 12px; padding: 14px; border: 1px solid #d9e1e8; }
+    .num { width: 42px; height: 42px; border-radius: 50%; background: #10243e; color: white; display: grid; place-items: center; font-weight: 700; }
+    .footer { margin-top: 28px; color: #6b7886; font-size: 12px; }
+    [data-state="correct"] { outline: 2px solid #0f7c7a; }
+    [data-state="incorrect"] { outline: 2px solid #b4483e; }
+    .callout { border-left: 4px solid #0f7c7a; background: white; padding: 14px 16px; }
+  </style>
+</head>
+<body>
+
+      <header class="top"><span>Operations</span><span>Incident review</span></header>
+      <main class="wrap">
+        <p class="kicker">Standard procedure</p>
+        <h1>Five steps after an incident</h1>
+        <div class="steps">
+          <article class="step"><div class="num">1</div><div><h2>Stabilize</h2><p>Stop the customer impact before collecting a perfect timeline.</p></div></article>
+          <article class="step"><div class="num">2</div><div><h2>Name an owner</h2><p>One person keeps notes and decides when the review is done.</p></div></article>
+          <article class="step"><div class="num">3</div><div><h2>Build the timeline</h2><p>Record what happened, not who should have known.</p></div></article>
+          <article class="step"><div class="num">4</div><div><h2>Find the contributing factors</h2><p>Look at tools, handoffs, and missing signals.</p></div></article>
+          <article class="step"><div class="num">5</div><div><h2>Assign a follow-up</h2><p>Each action has a name and a date. Close the review when those exist.</p></div></article>
+        </div>
+        <p class="footer">Client Alpha · Process Steps</p>
+      </main>
+    
+
+</body>
+</html>

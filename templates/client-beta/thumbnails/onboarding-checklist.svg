@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#12343a"/>
+  <g fill="#14b8c7"><rect x="170" y="110" width="460" height="300" rx="8" fill="#fff"/><rect x="200" y="150" width="280" height="14"/><rect x="200" y="190" width="400" height="8" opacity="0.3"/><rect x="200" y="214" width="400" height="8" opacity="0.3"/><rect x="200" y="250" width="400" height="110" opacity="0.12"/></g>
+  <text x="36" y="56" fill="#ffffff" font-family="Georgia, serif" font-size="28">Checklist</text>
+</svg>

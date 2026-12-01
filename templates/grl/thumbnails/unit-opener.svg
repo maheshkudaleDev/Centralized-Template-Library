@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#10281f"/>
+  <g fill="#e7d7a4"><rect x="80" y="150" width="300" height="180" rx="8" fill="#fff" opacity="0.16"/><rect x="420" y="170" width="280" height="160" rx="16" fill="#fff"/></g>
+  <text x="36" y="56" fill="#f6f1e7" font-family="Georgia, serif" font-size="28">Unit opener</text>
+</svg>

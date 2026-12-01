@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#1a120c"/>
+  <g fill="#d9d0c3"><rect x="140" y="140" width="520" height="240" fill="#fff"/><rect x="140" y="140" width="520" height="36"/><rect x="140" y="212" width="520" height="1" fill="#000" opacity="0.15"/><rect x="140" y="248" width="520" height="1" fill="#000" opacity="0.15"/><rect x="140" y="284" width="520" height="1" fill="#000" opacity="0.15"/></g>
+  <text x="36" y="56" fill="#f7f3eb" font-family="Georgia, serif" font-size="28">Glossary</text>
+</svg>

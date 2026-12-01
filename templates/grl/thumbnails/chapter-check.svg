@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#143528"/>
+  <g fill="#e7d7a4"><rect x="170" y="120" width="460" height="64" rx="8" fill="#fff"/><rect x="170" y="200" width="460" height="64" rx="8" fill="#fff"/><rect x="170" y="280" width="460" height="64" rx="8" fill="#fff"/><circle cx="200" cy="152" r="8"/><circle cx="200" cy="232" r="8"/><circle cx="200" cy="312" r="8"/></g>
+  <text x="36" y="56" fill="#f6f1e7" font-family="Georgia, serif" font-size="28">Chapter check</text>
+</svg>
